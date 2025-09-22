@@ -1,0 +1,27 @@
+./fetch_data_update_csv.py
+************* Module fetch_data_update_csv
+fetch_data_update_csv.py:2:12: E0602: Undefined variable 'os' (undefined-variable)
+fetch_data_update_csv.py:4:16: E0602: Undefined variable 'os' (undefined-variable)
+fetch_data_update_csv.py:5:12: E0602: Undefined variable 'os' (undefined-variable)
+fetch_data_update_csv.py:6:16: E0602: Undefined variable 'os' (undefined-variable)
+fetch_data_update_csv.py:9:12: R6101: Consider using namedtuple or dataclass for dictionary values (consider-using-namedtuple-or-dataclass)
+fetch_data_update_csv.py:43:11: E0602: Undefined variable 'redshift_connector' (undefined-variable)
+fetch_data_update_csv.py:55:15: E0602: Undefined variable 'os' (undefined-variable)
+fetch_data_update_csv.py:56:21: E0602: Undefined variable 'pd' (undefined-variable)
+fetch_data_update_csv.py:61:16: W0707: Consider explicitly re-raising using 'raise RuntimeError(f'{name}: Query failed and no fallback CSV found.\nError: {q_err}') from q_err' (raise-missing-from)
+fetch_data_update_csv.py:71:11: E0602: Undefined variable 'os' (undefined-variable)
+fetch_data_update_csv.py:72:17: E0602: Undefined variable 'pd' (undefined-variable)
+fetch_data_update_csv.py:76:12: W0707: Consider explicitly re-raising using 'raise RuntimeError(f'{name}: No fallback CSV found.') from conn_err' (raise-missing-from)
+fetch_data_update_csv.py:70:15: W0612: Unused variable '_' (unused-variable)
+fetch_data_update_csv.py:79:0: W0612: Unused variable 'airline_data' (unused-variable)
+fetch_data_update_csv.py:80:0: W0612: Unused variable 'airport_data' (unused-variable)
+fetch_data_update_csv.py:81:0: W0612: Unused variable 'city_data' (unused-variable)
+fetch_data_update_csv.py:82:0: W0612: Unused variable 'flight_date' (unused-variable)
+fetch_data_update_csv.py:83:0: W0612: Unused variable 'laser_incident_data' (unused-variable)
+fetch_data_update_csv.py:84:0: W0612: Unused variable 'state_data' (unused-variable)
+fetch_data_update_csv.py:85:0: W0612: Unused variable 'wildlife_strike_data' (unused-variable)
+
+-----------------------------------
+Your code has been rated at 0.00/10
+
+./coding_problems/candle_1.py

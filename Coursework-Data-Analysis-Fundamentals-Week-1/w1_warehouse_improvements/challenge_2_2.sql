@@ -1,0 +1,14 @@
+ALTER TABLE flight DROP COLUMN quarter;
+ALTER TABLE flight DROP COLUMN year;
+ALTER TABLE flight DROP COLUMN month;
+ALTER TABLE flight DROP COLUMN day_of_month;
+ALTER TABLE flight DROP COLUMN day_of_week;
+ALTER TABLE flight DROP COLUMN op_unique_carrier;
+ALTER TABLE flight DROP COLUMN dep_delay_new;
+ALTER TABLE flight DROP COLUMN arr_delay_new;
+ALTER TABLE flight DROP COLUMN year2;
+ALTER TABLE flight DROP COLUMN first_dep_time ;
+ALTER TABLE flight DROP COLUMN total_add_gtime;
+ALTER TABLE flight DROP COLUMN longest_add_gtime;
+ALTER TABLE flight DROP COLUMN dep_del15;
+ALTER TABLE flight DROP COLUMN arr_del15;

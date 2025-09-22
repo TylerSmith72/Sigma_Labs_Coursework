@@ -1,0 +1,23 @@
+{
+ "files": [
+  {
+   "file_name": "./blackjack/test_blackjack_oop.py",
+   "errors": [
+    "blackjack/blackjack_oop.py:39:0: W0612: Unused variable 'Hand' (unused-variable)",
+    "blackjack/blackjack_oop.py:67:0: W0612: Unused variable 'Deck' (unused-variable)"
+   ],
+   "score": 94.9
+  },
+  {
+   "file_name": "./blockbuster/test_blockbuster_challenge.py",
+   "errors": [
+    "blockbuster/blockbuster_oop.py:105:37: E1131: unsupported operand type(s) for | (unsupported-binary-operation)",
+    "blockbuster/blockbuster_oop.py:137:48: E1131: unsupported operand type(s) for | (unsupported-binary-operation)",
+    "blockbuster/blockbuster_oop.py:183:0: W0612: Unused variable 'DVD' (unused-variable)",
+    "blockbuster/blockbuster_oop.py:201:0: W0612: Unused variable 'VendingMachine' (unused-variable)"
+   ],
+   "score": 90.6
+  }
+ ],
+ "average_score": 92.8
+}

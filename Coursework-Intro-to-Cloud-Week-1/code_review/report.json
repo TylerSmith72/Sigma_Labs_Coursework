@@ -1,0 +1,28 @@
+{
+ "files": [
+  {
+   "file_name": "./langdale_zoo_api/app.py",
+   "errors": [
+    "langdale_zoo_api/app.py:22:0: W0612: Unused variable 'get_animals' (unused-variable)",
+    "langdale_zoo_api/app.py:40:0: W0612: Unused variable 'get_animal' (unused-variable)",
+    "langdale_zoo_api/app.py:60:0: W0612: Unused variable 'get_exhibits' (unused-variable)",
+    "langdale_zoo_api/app.py:78:0: W0612: Unused variable 'get_staff' (unused-variable)",
+    "langdale_zoo_api/app.py:96:0: W0612: Unused variable 'get_visitors' (unused-variable)",
+    "langdale_zoo_api/app.py:115:0: W0612: Unused variable 'home' (unused-variable)",
+    "langdale_zoo_api/app.py:119:0: W0612: Unused variable 'animals_page' (unused-variable)",
+    "langdale_zoo_api/app.py:138:0: W0612: Unused variable 'exhibits_page' (unused-variable)",
+    "langdale_zoo_api/app.py:157:0: W0612: Unused variable 'staff_page' (unused-variable)",
+    "langdale_zoo_api/app.py:176:0: W0612: Unused variable 'visit_page' (unused-variable)"
+   ],
+   "score": 92.4
+  },
+  {
+   "file_name": "./cookie_clicker/server.py",
+   "errors": [
+    "cookie_clicker/server.py:41:4: C0103: Method name \"do_POST\" doesn't conform to '(([a-z_][a-z0-9_]*)|([A-Z][a-zA-Z0-9]+))$' pattern (invalid-name)"
+   ],
+   "score": 96.7
+  }
+ ],
+ "average_score": 94.6
+}

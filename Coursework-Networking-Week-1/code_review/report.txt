@@ -1,0 +1,31 @@
+./coding_problems/01-monday/monday.py
+./coding_problems/01-monday/test_monday.py
+./coding_problems/03-wednesday/test_wednesday.py
+./coding_problems/03-wednesday/wednesday.py
+./coding_problems/05-friday/test_friday.py
+./coding_problems/05-friday/friday.py
+./coding_problems/04-thursday/thursday.py
+./coding_problems/04-thursday/test_thursday.py
+./coding_problems/02-tuesday/test_tuesday.py
+./coding_problems/02-tuesday/tuesday.py
+./countries/test_countries.py
+./countries/countries.py
+
+------------------------------------
+Your code has been rated at 10.00/10
+
+./airports/airports.py
+************* Module airports
+airports/airports.py:38:30: E0606: Possibly using variable 'flight_data' before assignment (possibly-used-before-assignment)
+airports/airports.py:80:0: C0103: Function name "load_airport_JSON" doesn't conform to '(?:(?P<snake_case>[a-z_]+)|(?P<PascalCase>[^a-z][A-Za-z]+)|(?P<camelCase>[^A-Z][A-Za-z]+))$' pattern (invalid-name)
+airports/airports.py:82:8: W1514: Using open without explicitly specifying an encoding (unspecified-encoding)
+airports/airports.py:82:8: R1732: Consider using 'with' for resource-allocating operations (consider-using-with)
+airports/airports.py:99:11: C0121: Comparison 'airport['name'] != None' should be 'airport['name'] is not None' (singleton-comparison)
+airports/airports.py:267:8: C0103: Constant name "filename" doesn't conform to the `UPPER_CASE` group in the '(?:(?P<snake_case>[a-z_]+)|(?P<UPPER_CASE>[A-Z_]+)|(?P<PascalCase>[^a-z][A-Za-z]+)|(?P<camelCase>[^A-Z][A-Za-z]+))$' pattern (invalid-name)
+airports/airports.py:270:8: C0103: Constant name "filename" doesn't conform to the `UPPER_CASE` group in the '(?:(?P<snake_case>[a-z_]+)|(?P<UPPER_CASE>[A-Z_]+)|(?P<PascalCase>[^a-z][A-Za-z]+)|(?P<camelCase>[^A-Z][A-Za-z]+))$' pattern (invalid-name)
+airports/airports.py:232:4: C0103: Variable name "possibleChoices" doesn't conform to the `snake_case` group in the '(?:(?P<snake_case>[a-z_]+)|(?P<PascalCase>[^a-z][A-Za-z]+)|(?P<camelCase>[^A-Z][A-Za-z]+))$' pattern (invalid-name)
+airports/airports.py:232:4: W0612: Unused variable 'possibleChoices' (unused-variable)
+
+-----------------------------------
+Your code has been rated at 9.08/10
+

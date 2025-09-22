@@ -1,0 +1,59 @@
+./pipeline/extract.py
+************* Module extract
+pipeline/extract.py:12:4: C0501: `for` loop could be `not any(name.startswith(prefix) for prefix in prefixes)` (consider-using-any-or-all)
+pipeline/extract.py:22:4: C0501: `for` loop could be `not any(name.endswith(ext) for ext in extensions)` (consider-using-any-or-all)
+pipeline/extract.py:29:21: C0103: Argument name "s3" doesn't conform to '(?:(?P<snake_case>[a-z_]+)|(?P<UPPER_CASE>[A-Z_]+)|(?P<PascalCase>[^a-z][A-Za-z]+)|(?P<camelCase>[^A-Z][A-Za-z]+))$' pattern (invalid-name)
+pipeline/extract.py:35:30: C0103: Argument name "s3" doesn't conform to '(?:(?P<snake_case>[a-z_]+)|(?P<UPPER_CASE>[A-Z_]+)|(?P<PascalCase>[^a-z][A-Za-z]+)|(?P<camelCase>[^A-Z][A-Za-z]+))$' pattern (invalid-name)
+pipeline/extract.py:41:29: C0103: Argument name "s3" doesn't conform to '(?:(?P<snake_case>[a-z_]+)|(?P<UPPER_CASE>[A-Z_]+)|(?P<PascalCase>[^a-z][A-Za-z]+)|(?P<camelCase>[^A-Z][A-Za-z]+))$' pattern (invalid-name)
+pipeline/extract.py:49:30: C0103: Argument name "s3" doesn't conform to '(?:(?P<snake_case>[a-z_]+)|(?P<UPPER_CASE>[A-Z_]+)|(?P<PascalCase>[^a-z][A-Za-z]+)|(?P<camelCase>[^A-Z][A-Za-z]+))$' pattern (invalid-name)
+pipeline/extract.py:53:48: C0103: Argument name "s3" doesn't conform to '(?:(?P<snake_case>[a-z_]+)|(?P<UPPER_CASE>[A-Z_]+)|(?P<PascalCase>[^a-z][A-Za-z]+)|(?P<camelCase>[^A-Z][A-Za-z]+))$' pattern (invalid-name)
+pipeline/extract.py:41:0: W0612: Unused variable 'download_all_from_bucket' (unused-variable)
+pipeline/extract.py:49:0: W0612: Unused variable 'download_file_from_bucket' (unused-variable)
+
+-----------------------------------
+Your code has been rated at 8.36/10
+
+./pipeline/test_extract.py
+************* Module test_extract
+pipeline/test_extract.py:4:0: W0612: Unused variable 'test_is_matching_prefix_true' (unused-variable)
+pipeline/test_extract.py:8:0: W0612: Unused variable 'test_is_matching_prefix_false' (unused-variable)
+pipeline/test_extract.py:12:0: W0612: Unused variable 'test_is_matching_extension_true' (unused-variable)
+pipeline/test_extract.py:16:0: W0612: Unused variable 'test_is_matching_extension_false' (unused-variable)
+
+-----------------------------------
+Your code has been rated at 5.56/10
+
+./pipeline/pipeline.py
+************* Module pipeline
+pipeline/pipeline.py:59:9: W1514: Using open without explicitly specifying an encoding (unspecified-encoding)
+pipeline/pipeline.py:64:11: C0121: Comparison 'row_count == None' should be 'row_count is None' (singleton-comparison)
+pipeline/pipeline.py:66:12: W1203: Use lazy % formatting in logging functions (logging-fstring-interpolation)
+pipeline/pipeline.py:108:16: W1203: Use lazy % formatting in logging functions (logging-fstring-interpolation)
+pipeline/pipeline.py:114:0: C0103: Function name "str2bool" doesn't conform to '(?:(?P<snake_case>[a-z_]+)|(?P<PascalCase>[^a-z][A-Za-z]+)|(?P<camelCase>[^A-Z][A-Za-z]+))$' pattern (invalid-name)
+pipeline/pipeline.py:119:20: R6201: Consider using set for membership test (use-set-for-membership)
+pipeline/pipeline.py:122:20: R6201: Consider using set for membership test (use-set-for-membership)
+
+-----------------------------------
+Your code has been rated at 9.20/10
+
+./kafka/consumer.py
+************* Module consumer
+kafka/consumer.py:4:0: W0612: Unused variable 'loads' (unused-variable)
+kafka/consumer.py:4:0: W0611: Unused loads imported from json (unused-import)
+
+-----------------------------------
+Your code has been rated at 8.67/10
+
+./kafka/consumer_latest.py
+************* Module consumer_latest
+kafka/consumer_latest.py:19:38: C0121: Comparison 'key == None' should be 'key is None' (singleton-comparison)
+kafka/consumer_latest.py:35:8: W0612: Unused variable 'at_date' (unused-variable)
+kafka/consumer_latest.py:36:8: W0612: Unused variable 'site_int' (unused-variable)
+kafka/consumer_latest.py:42:12: W0612: Unused variable 'type_int' (unused-variable)
+kafka/consumer_latest.py:103:9: E0606: Possibly using variable 'conn' before assignment (possibly-used-before-assignment)
+kafka/consumer_latest.py:102:0: R1710: Either all return statements in a function should return an expression, or none of them should. (inconsistent-return-statements)
+kafka/consumer_latest.py:187:12: W0612: Unused variable 'required_types' (unused-variable)
+
+-----------------------------------
+Your code has been rated at 8.84/10
+

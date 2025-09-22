@@ -1,0 +1,33 @@
+./langdale_zoo_api/app.py
+************* Module app
+langdale_zoo_api/app.py:22:0: W0612: Unused variable 'get_animals' (unused-variable)
+langdale_zoo_api/app.py:40:0: W0612: Unused variable 'get_animal' (unused-variable)
+langdale_zoo_api/app.py:60:0: W0612: Unused variable 'get_exhibits' (unused-variable)
+langdale_zoo_api/app.py:78:0: W0612: Unused variable 'get_staff' (unused-variable)
+langdale_zoo_api/app.py:96:0: W0612: Unused variable 'get_visitors' (unused-variable)
+langdale_zoo_api/app.py:115:0: W0612: Unused variable 'home' (unused-variable)
+langdale_zoo_api/app.py:119:0: W0612: Unused variable 'animals_page' (unused-variable)
+langdale_zoo_api/app.py:138:0: W0612: Unused variable 'exhibits_page' (unused-variable)
+langdale_zoo_api/app.py:157:0: W0612: Unused variable 'staff_page' (unused-variable)
+langdale_zoo_api/app.py:176:0: W0612: Unused variable 'visit_page' (unused-variable)
+
+-----------------------------------
+Your code has been rated at 9.24/10
+
+./cookie_clicker/server.py
+************* Module server
+cookie_clicker/server.py:41:4: C0103: Method name "do_POST" doesn't conform to '(([a-z_][a-z0-9_]*)|([A-Z][a-zA-Z0-9]+))$' pattern (invalid-name)
+
+-----------------------------------
+Your code has been rated at 9.67/10
+
+./coding_problems/01-monday/monday.py
+./coding_problems/01-monday/test_monday.py
+./coding_problems/03-wednesday/test_wednesday.py
+./coding_problems/03-wednesday/wednesday.py
+./coding_problems/05-friday/test_friday.py
+./coding_problems/05-friday/friday.py
+./coding_problems/04-thursday/thursday.py
+./coding_problems/04-thursday/test_thursday.py
+./coding_problems/02-tuesday/test_tuesday.py
+./coding_problems/02-tuesday/tuesday.py

@@ -1,0 +1,64 @@
+./coding_problems/01-monday/test_monday_2.py
+./coding_problems/01-monday/monday_2.py
+./coding_problems/03-wednesday/test_wednesday_2.py
+./coding_problems/03-wednesday/wednesday_2.py
+./coding_problems/05-friday/test_friday_2.py
+./coding_problems/05-friday/friday_2.py
+./coding_problems/04-thursday/test_thursday_2.py
+./coding_problems/04-thursday/thursday_2.py
+./coding_problems/02-tuesday/tuesday_2.py
+./coding_problems/02-tuesday/test_tuesday_2.py
+./movie_api/database.py
+************* Module database
+movie_api/database.py:83:0: R0913: Too many arguments (11/10) (too-many-arguments)
+movie_api/database.py:83:0: R0917: Too many positional arguments (11/5) (too-many-positional-arguments)
+movie_api/database.py:84:17: W0613: Unused argument 'genre' (unused-argument)
+movie_api/database.py:60:0: W0612: Unused variable 'get_movies' (unused-variable)
+movie_api/database.py:83:0: W0612: Unused variable 'create_movie' (unused-variable)
+movie_api/database.py:156:0: W0612: Unused variable 'delete_movie' (unused-variable)
+movie_api/database.py:209:0: W0612: Unused variable 'get_movie_by_country' (unused-variable)
+
+-----------------------------------
+Your code has been rated at 8.94/10
+
+./movie_api/api.py
+************* Module api
+movie_api/api.py:29:4: R1705: Unnecessary "elif" after "return", remove the leading "el" from "elif" (no-else-return)
+movie_api/api.py:27:0: R1710: Either all return statements in a function should return an expression, or none of them should. (inconsistent-return-statements)
+movie_api/api.py:78:4: R1705: Unnecessary "elif" after "return", remove the leading "el" from "elif" (no-else-return)
+movie_api/api.py:77:0: R1710: Either all return statements in a function should return an expression, or none of them should. (inconsistent-return-statements)
+movie_api/api.py:22:0: W0612: Unused variable 'endpoint_index' (unused-variable)
+movie_api/api.py:27:0: W0612: Unused variable 'endpoint_get_movies' (unused-variable)
+movie_api/api.py:77:0: W0612: Unused variable 'endpoint_get_movie' (unused-variable)
+movie_api/api.py:97:0: W0612: Unused variable 'endpoint_get_movies_by_country' (unused-variable)
+
+-----------------------------------
+Your code has been rated at 8.90/10
+
+./movie_api/import.py
+************* Module import
+movie_api/import.py:7:13: W0613: Unused argument 'filename' (unused-argument)
+movie_api/import.py:11:30: W0613: Unused argument 'movies' (unused-argument)
+movie_api/import.py:16:4: E1111: Assigning result of a function call, where the function has no return (assignment-from-no-return)
+movie_api/import.py:3:0: W0612: Unused variable 'csv' (unused-variable)
+movie_api/import.py:4:0: W0612: Unused variable 'psycopg2' (unused-variable)
+movie_api/import.py:3:0: W0611: Unused import csv (unused-import)
+movie_api/import.py:4:0: W0611: Unused import psycopg2 (unused-import)
+
+-----------------------------------
+Your code has been rated at 0.00/10
+
+./movie_api/test_api.py
+************* Module test_api
+movie_api/test_api.py:8:0: W0612: Unused variable 'client' (unused-variable)
+movie_api/test_api.py:14:0: W0612: Unused variable 'test_endpoint_index' (unused-variable)
+movie_api/test_api.py:20:0: W0612: Unused variable 'test_endpoint_get_movies' (unused-variable)
+movie_api/test_api.py:25:0: W0612: Unused variable 'test_endpoint_get_movie' (unused-variable)
+movie_api/test_api.py:2:0: W0612: Unused variable 'json' (unused-variable)
+movie_api/test_api.py:3:0: W0612: Unused variable 'datetime' (unused-variable)
+movie_api/test_api.py:2:0: W0611: Unused json imported from flask (unused-import)
+movie_api/test_api.py:3:0: W0611: Unused datetime imported from datetime (unused-import)
+
+-----------------------------------
+Your code has been rated at 5.56/10
+

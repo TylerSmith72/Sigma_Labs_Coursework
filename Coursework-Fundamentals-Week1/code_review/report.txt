@@ -1,0 +1,55 @@
+./blackjack/test_blackjack_coaches.py
+./blackjack/blackjack.py
+************* Module blackjack
+blackjack/blackjack.py:120:0: W0612: Unused variable 'place_bet' (unused-variable)
+blackjack/blackjack.py:129:0: W0612: Unused variable 'pay_user' (unused-variable)
+
+-----------------------------------
+Your code has been rated at 9.79/10
+
+./blackjack/test_blackjack_trainees.py
+./blackjack/support/testing_util.py
+./tdd/generate_card.py
+************* Module generate_card
+tdd/generate_card.py:5:0: W0612: Unused variable 'generate_card' (unused-variable)
+tdd/generate_card.py:17:0: W0612: Unused variable 'get_score' (unused-variable)
+
+-----------------------------------
+Your code has been rated at 8.89/10
+
+./tdd/test_generate_card.py
+./TDD_Workshop/main.py
+************* Module main
+TDD_Workshop/main.py:11:8: R1705: Unnecessary "elif" after "return", remove the leading "el" from "elif" (no-else-return)
+TDD_Workshop/main.py:15:13: C0123: Use isinstance() rather than type() for a typecheck. (unidiomatic-typecheck)
+TDD_Workshop/main.py:23:7: C0123: Use isinstance() rather than type() for a typecheck. (unidiomatic-typecheck)
+TDD_Workshop/main.py:4:0: W0612: Unused variable 'is_valid_square' (unused-variable)
+TDD_Workshop/main.py:21:0: W0612: Unused variable 'count_words' (unused-variable)
+
+-----------------------------------
+Your code has been rated at 8.21/10
+
+./TDD_Workshop/test_main.py
+************* Module test_main
+TDD_Workshop/test_main.py:25:11: C0121: Comparison 'is_valid_square([1, 3, 17, 1]) == False' should be 'is_valid_square([1, 3, 17, 1]) is False' if checking for the singleton value False, or 'not is_valid_square([1, 3, 17, 1])' if testing for falsiness (singleton-comparison)
+TDD_Workshop/test_main.py:28:0: C0103: Function name "test_is_valid_square_valid_false_input_2" doesn't conform to '(?:(?P<snake_case>[a-z_]+)|(?P<PascalCase>[^a-z][A-Za-z]+)|(?P<camelCase>[^A-Z][A-Za-z]+))$' pattern (invalid-name)
+TDD_Workshop/test_main.py:29:11: C0121: Comparison 'is_valid_square([0, 0, 0, 0]) == False' should be 'is_valid_square([0, 0, 0, 0]) is False' if checking for the singleton value False, or 'not is_valid_square([0, 0, 0, 0])' if testing for falsiness (singleton-comparison)
+TDD_Workshop/test_main.py:32:0: C0103: Function name "test_is_valid_square_valid_false_input_3" doesn't conform to '(?:(?P<snake_case>[a-z_]+)|(?P<PascalCase>[^a-z][A-Za-z]+)|(?P<camelCase>[^A-Z][A-Za-z]+))$' pattern (invalid-name)
+TDD_Workshop/test_main.py:33:11: C0121: Comparison 'is_valid_square([0, 0, 0, 0, 5]) == False' should be 'is_valid_square([0, 0, 0, 0, 5]) is False' if checking for the singleton value False, or 'not is_valid_square([0, 0, 0, 0, 5])' if testing for falsiness (singleton-comparison)
+TDD_Workshop/test_main.py:36:0: C0103: Function name "test_is_valid_square_valid_false_input_4" doesn't conform to '(?:(?P<snake_case>[a-z_]+)|(?P<PascalCase>[^a-z][A-Za-z]+)|(?P<camelCase>[^A-Z][A-Za-z]+))$' pattern (invalid-name)
+TDD_Workshop/test_main.py:37:11: C0121: Comparison 'is_valid_square([1, 1, 1, 1, '1']) == False' should be 'is_valid_square([1, 1, 1, 1, '1']) is False' if checking for the singleton value False, or 'not is_valid_square([1, 1, 1, 1, '1'])' if testing for falsiness (singleton-comparison)
+TDD_Workshop/test_main.py:48:0: C0103: Function name "test_count_words_valid_false_input_2" doesn't conform to '(?:(?P<snake_case>[a-z_]+)|(?P<PascalCase>[^a-z][A-Za-z]+)|(?P<camelCase>[^A-Z][A-Za-z]+))$' pattern (invalid-name)
+TDD_Workshop/test_main.py:52:0: C0103: Function name "test_count_words_valid_false_input_3" doesn't conform to '(?:(?P<snake_case>[a-z_]+)|(?P<PascalCase>[^a-z][A-Za-z]+)|(?P<camelCase>[^A-Z][A-Za-z]+))$' pattern (invalid-name)
+TDD_Workshop/test_main.py:20:0: W0612: Unused variable 'test_is_valid_square_valid_true_input' (unused-variable)
+TDD_Workshop/test_main.py:24:0: W0612: Unused variable 'test_is_valid_square_valid_false_input' (unused-variable)
+TDD_Workshop/test_main.py:28:0: W0612: Unused variable 'test_is_valid_square_valid_false_input_2' (unused-variable)
+TDD_Workshop/test_main.py:32:0: W0612: Unused variable 'test_is_valid_square_valid_false_input_3' (unused-variable)
+TDD_Workshop/test_main.py:36:0: W0612: Unused variable 'test_is_valid_square_valid_false_input_4' (unused-variable)
+TDD_Workshop/test_main.py:40:0: W0612: Unused variable 'test_count_words_valid_true_input' (unused-variable)
+TDD_Workshop/test_main.py:44:0: W0612: Unused variable 'test_count_words_valid_false_input' (unused-variable)
+TDD_Workshop/test_main.py:48:0: W0612: Unused variable 'test_count_words_valid_false_input_2' (unused-variable)
+TDD_Workshop/test_main.py:52:0: W0612: Unused variable 'test_count_words_valid_false_input_3' (unused-variable)
+
+-----------------------------------
+Your code has been rated at 1.00/10
+

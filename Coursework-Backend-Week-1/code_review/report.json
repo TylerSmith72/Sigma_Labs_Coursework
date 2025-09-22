@@ -1,0 +1,59 @@
+{
+ "files": [
+  {
+   "file_name": "./coding_problems/01-monday/monday.py",
+   "errors": [
+    "social_news/news_scraper.py:10:11: E0602: Undefined variable 'html_doc' (undefined-variable)",
+    "social_news/news_scraper.py:7:11: R1732: Consider using 'with' for resource-allocating operations (consider-using-with)",
+    "social_news/news_scraper.py:9:4: W0612: Unused variable 'html' (unused-variable)",
+    "social_news/news_scraper.py:13:21: W0613: Unused argument 'domain_url' (unused-argument)",
+    "social_news/news_scraper.py:15:4: W0612: Unused variable 'soup' (unused-variable)",
+    "social_news/news_scraper.py:13:0: W0612: Unused variable 'parse_stories_bs' (unused-variable)",
+    "social_news/news_scraper.py:23:4: W0612: Unused variable 'bbc_html_doc' (unused-variable)",
+    "social_news/news_scraper.py:2:0: W0612: Unused variable 'datetime' (unused-variable)",
+    "social_news/news_scraper.py:2:0: W0611: Unused datetime imported from datetime (unused-import)"
+   ],
+   "score": 13.3
+  },
+  {
+   "file_name": "./social_news/api.py",
+   "errors": [
+    "social_news/api.py:84:8: W0622: Redefining built-in 'id' (redefined-builtin)",
+    "social_news/api.py:13:0: W0612: Unused variable 'index' (unused-variable)",
+    "social_news/api.py:19:0: W0612: Unused variable 'addstory' (unused-variable)",
+    "social_news/api.py:25:0: W0612: Unused variable 'scrape' (unused-variable)",
+    "social_news/api.py:31:0: W0612: Unused variable 'get_stories' (unused-variable)",
+    "social_news/api.py:114:0: W0612: Unused variable 'update_story' (unused-variable)",
+    "social_news/api.py:175:0: W0612: Unused variable 'update_story_vote' (unused-variable)",
+    "social_news/api.py:5:0: W0612: Unused variable 'save_to_file' (unused-variable)",
+    "social_news/api.py:5:0: W0612: Unused variable 'load_from_file' (unused-variable)",
+    "social_news/api.py:5:0: W0611: Unused save_to_file imported from storage (unused-import)",
+    "social_news/api.py:5:0: W0611: Unused load_from_file imported from storage (unused-import)"
+   ],
+   "score": 89.4
+  },
+  {
+   "file_name": "./social_news/storage.py",
+   "errors": [
+    "social_news/storage.py:3:4: W2301: Unnecessary ellipsis constant (unnecessary-ellipsis)",
+    "social_news/storage.py:1:17: W0613: Unused argument 'data' (unused-argument)",
+    "social_news/storage.py:8:4: W2301: Unnecessary ellipsis constant (unnecessary-ellipsis)",
+    "social_news/storage.py:1:0: W0612: Unused variable 'save_to_file' (unused-variable)",
+    "social_news/storage.py:6:0: W0612: Unused variable 'load_from_file' (unused-variable)"
+   ],
+   "score": 0.0
+  },
+  {
+   "file_name": "./pokemon/app.py",
+   "errors": [
+    "pokemon/app.py:25:0: W0612: Unused variable 'pokemon' (unused-variable)",
+    "pokemon/app.py:31:0: W0612: Unused variable 'get_all_pokemon' (unused-variable)",
+    "pokemon/app.py:38:0: W0612: Unused variable 'get_pokemon_by_id' (unused-variable)",
+    "pokemon/app.py:49:0: W0612: Unused variable 'get_pokemon_types_by_id' (unused-variable)",
+    "pokemon/app.py:63:0: W0612: Unused variable 'get_pokemon_by_type' (unused-variable)"
+   ],
+   "score": 87.5
+  }
+ ],
+ "average_score": 47.6
+}

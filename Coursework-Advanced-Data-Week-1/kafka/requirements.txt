@@ -1,0 +1,5 @@
+python-dotenv
+confluent-kafka
+psycopg2-binary
+argparse
+datetime

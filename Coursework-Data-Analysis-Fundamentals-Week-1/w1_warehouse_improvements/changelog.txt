@@ -1,0 +1,23 @@
+# Data Warehouse Changelog
+
+All changes to the data warehouse should be logged in this file. Entries should consist of a date, a short summary, and a list of changes. All changes should be clear on what has been changed and why.
+
+Entries should be logged in reverse chronological order, with most-recent changes listed first This file does not use semantic versioning.
+
+## 01/01/01 - Added example log
+
+- Demonstrated date format to guide new developers
+- ...
+
+---
+
+## 2025/08/06 - Unnecessary Columns and Rows
+- Removed irrelevant columns from flight table
+- Removed duplicate rows in flight and state table
+- Created full_airport_details view
+- Added date_time (timestamp) column to laser_incident table
+- Converted date_at and time_at to timestamps and added them to date_time
+
+## 2025/08/04 - Updated column names
+- Updated 'city' and 'state' tables to use '[entity]_name' convention.
+- Removed duplicate columns from the 'flight' table.
